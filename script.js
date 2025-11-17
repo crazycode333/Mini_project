@@ -1,4 +1,4 @@
-const emailJsPublicKey = "VDZ4knzM1kH7He_Lo"; // Your EmailJS public key
+const emailJsPublicKey = "3aUsedNq3Ol1tGgvz"; // Your EmailJS public key
 
 // Simple inquiry form handler
 document.addEventListener('DOMContentLoaded', function() {
@@ -155,11 +155,11 @@ document.addEventListener('DOMContentLoaded', function() {
             };
 
             // Send emails using EmailJS
-            const serviceId = 'service_251x2ma'; // Your EmailJS service ID
+            const serviceId = 'service_lf1ygdd'; // Your EmailJS service ID
             
             // Template IDs for different emails
-            const userConfirmationTemplate = 'template_znr8kor'; // Template for user confirmation
-            const adminNotificationTemplate = 'template_cfg8uob'; // Template for admin notification
+            const userConfirmationTemplate = 'template_4xyfv4t'; // Template for user confirmation
+            const adminNotificationTemplate = 'template_inyps41'; // Template for admin notification
 
             // Send admin notification email
             await emailjs.send(serviceId, adminNotificationTemplate, {
